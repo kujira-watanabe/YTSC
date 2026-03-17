@@ -1,0 +1,24 @@
+/* サイドバーのShortsボタンを隠す */
+ytd-guide-entry-renderer:has(a[href="/shorts/"]),
+ytd-mini-guide-entry-renderer:has(a[href="/shorts/"]),
+ytd-guide-entry-renderer:has(a[title="ショート"]),
+ytd-guide-entry-renderer:has(a[title="Shorts"]),
+a[path="shorts"],
+a[href="/shorts/"] {
+    display: none !important;
+}
+
+/* ホームのShorts棚を隠す */
+ytd-rich-shelf-renderer[is-shorts],
+ytd-reel-shelf-renderer {
+    display: none !important;
+}
+
+/* 検索結果・おすすめ・動画リスト内のShorts（より確実に非表示） */
+ytd-video-renderer:has(a[href^="/shorts/"]),
+ytd-grid-video-renderer:has(a[href^="/shorts/"]),
+ytd-compact-video-renderer:has(a[href^="/shorts/"]),
+ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+ytd-reel-item-renderer {
+    display: none !important;
+}
